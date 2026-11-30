@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShareAble · Share more, waste less</title>
+<meta name="description" content="ShareAble is an app for CIS students. Post the stuff you don't need anymore, and someone at school who needs it can ask for it.">
+<link rel="canonical" href="https://shareablecis.com/">
+<meta name="theme-color" content="#FFF6E5">
+<link rel="icon" type="image/png" href="assets/logo/sharity-app-icon.png">
+<link rel="apple-touch-icon" href="assets/logo/sharity-app-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ShareAble">
+<meta property="og:url" content="https://shareablecis.com/">
+<meta property="og:title" content="ShareAble · Share more, waste less">
+<meta property="og:description" content="ShareAble is an app for CIS students. Post the stuff you don't need anymore, and someone at school who needs it can ask for it.">
+<meta property="og:image" content="https://shareablecis.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sharity the cardboard box waving next to the ShareAble logo">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Icons and drawings used inside the app screens -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4.5l8 6.5v8.5h-5.5v-5.5h-5v5.5H4z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15.2 15.2 4.8 4.8"/></symbol>
+  <symbol id="i-post" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><path d="M12 8.5v7M8.5 12h7"/></symbol>
+  <symbol id="i-me" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M5 20c1.3-3.8 3.8-5.5 7-5.5s5.7 1.7 7 5.5"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7.5" stroke-dasharray="3.2 2.7"/></symbol>
+  <symbol id="c-book" viewBox="0 0 24 24"><path d="M3 6.5c3-1.2 6-1 9 1 3-2 6-2.2 9-1v12c-3-1.2-6-1-9 1-3-2-6-2.2-9-1zM12 7.5v12"/></symbol>
+  <symbol id="c-shirt" viewBox="0 0 24 24"><path d="M8.5 4 4 7l2 4 2-1v10h8V10l2 1 2-4-4.5-3c-.8 1.4-2 2-3.5 2s-2.7-.6-3.5-2z"/></symbol>
+  <symbol id="c-pencil" viewBox="0 0 24 24"><path d="m5 19 1-4.5L16 4.5 19.5 8l-10 10zM14 7l3.5 3.5"/></symbol>
+  <symbol id="c-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c3 2.6 3 13.4 0 16M12 4c-3 2.6-3 13.4 0 16"/></symbol>
+  <symbol id="c-laptop" viewBox="0 0 24 24"><rect x="5" y="5.5" width="14" height="9.5" rx="1.5"/><path d="M3 18.5h18"/></symbol>
+  <symbol id="c-sofa" viewBox="0 0 24 24"><path d="M5 11V8.5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2V11M3 12.5a2 2 0 0 1 4 0V14h10v-1.5a2 2 0 0 1 4 0V18H3zM6 18v2M18 18v2"/></symbol>
+  <symbol id="ill-calc" viewBox="0 0 120 120">
+    <g transform="rotate(-8 60 60)" stroke="#2B2B2B" stroke-linejoin="round">
+      <rect x="34" y="10" width="52" height="98" rx="10" fill="#80B155" stroke-width="4"/>
+      <rect x="43" y="21" width="34" height="23" rx="4" fill="#EAEF9D" stroke-width="3"/>
+      <path d="M49 33h9l4-6 5 11 3-5h3" fill="none" stroke="#336A29" stroke-width="2.5" stroke-linecap="round"/>
+      <g fill="#FFF6E5" stroke-width="2.5">
+        <circle cx="47" cy="56" r="4.2"/><circle cx="60" cy="56" r="4.2"/><circle cx="73" cy="56" r="4.2"/>
+        <circle cx="47" cy="69" r="4.2"/><circle cx="60" cy="69" r="4.2"/><circle cx="73" cy="69" r="4.2"/>
+        <circle cx="47" cy="82" r="4.2"/><circle cx="60" cy="82" r="4.2"/><circle cx="73" cy="82" r="4.2"/>
+        <circle cx="47" cy="95" r="4.2"/><circle cx="60" cy="95" r="4.2"/><circle cx="73" cy="95" r="4.2" fill="#FF7A59"/>
+      </g>
+    </g>
+  </symbol>
+  <symbol id="ill-books" viewBox="0 0 120 120">
+    <g stroke="#2B2B2B" stroke-width="4" stroke-linejoin="round">
+      <rect x="16" y="78" width="88" height="20" rx="4" fill="#FF7A59"/>
+      <path d="M24 88h72" stroke="#FFF6E5" stroke-width="3" stroke-linecap="round"/>
+      <rect x="22" y="58" width="78" height="20" rx="4" fill="#80B155"/>
+      <path d="M30 68h62" stroke="#EAEF9D" stroke-width="3" stroke-linecap="round"/>
+      <g transform="rotate(-5 60 46)">
+        <rect x="28" y="36" width="66" height="22" rx="4" fill="#D4A373"/>
+        <rect x="46" y="42" width="30" height="10" rx="2" fill="#FFF6E5" stroke-width="2.5"/>
+        <path d="M80 36V22l6 5 6-5v14" fill="#C1D95C" stroke-width="3"/>
+      </g>
+    </g>
+  </symbol>
+</svg>
+
+<header class="topbar">
+  <a class="brand" href="./">
+    <img src="assets/web/sa-logo.webp" width="52" height="52" alt="">
+    <span>ShareAble</span>
+  </a>
+  <!-- Placeholder: replace every #APP_STORE_URL (here, in the hero and in play.html) with the real App Store link. -->
+  <a class="btn btn-small" href="#APP_STORE_URL">Get the app</a>
+</header>
+
+<main>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-art">
+      <img class="hero-sharity" src="assets/web/sharity-wave.webp" width="880" height="958"
+           alt="Sharity, a cardboard box with a leaf on top, waving hello">
+      <img class="sticker sticker-hero" src="assets/web/sticker-share-it.webp" width="320" height="397" alt="">
+    </div>
+
+    <div class="hero-text">
+      <h1 id="hero-title">Don’t bin it. <span class="scribble">Share<svg viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M4 15 C 30 7, 52 20, 80 12 S 128 5, 152 13 S 186 18, 196 9"/></svg></span> it.</h1>
+      <p class="lede">ShareAble is an app for CIS students. Post the stuff you don’t need anymore, and someone at school who needs it can ask for it.</p>
+      <div class="actions">
+        <a class="btn" href="#APP_STORE_URL">Get the app</a>
+        <a class="btn btn-outline" href="play.html">Play the game</a>
+        <!-- Instagram: add once the team has a handle.
+        <a class="btn btn-outline" href="https://instagram.com/HANDLE" target="_blank" rel="noopener">Follow for launch news</a>
+        -->
+      </div>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how-title">
+    <h2 id="how-title">How it works</h2>
+    <div class="how-body">
+      <ol class="steps" role="list">
+        <li><h3>Snap it.</h3><p>Take a photo of something you don’t need.</p></li>
+        <li><h3>Post it.</h3><p>It goes up for everyone at CIS to see.</p></li>
+        <li><h3>Someone asks.</h3><p>A student who needs it sends a request.</p></li>
+        <li><h3>Hand it over.</h3><p>Meet at school and pass it on.</p></li>
+      </ol>
+
+      <!-- App screens, drawn in HTML so they stay sharp. One slide shows at a time. -->
+      <div class="show" id="show" aria-roledescription="carousel" aria-label="Screens from the ShareAble app">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="slides">
+
+              <!-- 1. Posting an item -->
+              <div class="slide" role="img" data-caption="Posting a calculator"
+                   aria-label="App screen: posting a graphing calculator. The photo, name, quantity, category and year levels are filled in, with a Post it button.">
+                <div class="app">
+                  <div class="app-status"><span>9:41</span><span class="app-island"></span><svg class="app-batt" viewBox="0 0 26 12"><rect x="1" y="1" width="21" height="10" rx="3"/><rect x="3.5" y="3.5" width="14" height="5" rx="1.5" class="fill"/><path d="M24 4.5v3"/></svg></div>
+                  <div class="app-body">
+                    <p class="app-title">Post an item</p>
+                    <div class="app-photo app-photo-calc"><svg viewBox="0 0 120 120"><use href="#ill-calc"/></svg><span class="app-photo-tag">Change photo</span></div>
+                    <div class="app-card">
+                      <div class="app-row"><span class="muted">Name</span><span>Graphing calculator</span></div>
+                      <div class="app-row"><span class="muted">Quantity</span><span>1</span></div>
+                      <div class="app-row"><span class="muted">Category</span><span class="green">Educational ›</span></div>
+                    </div>
+                    <div class="app-card">
+                      <div class="app-row"><span>Suggest year levels</span><span class="app-toggle"></span></div>
+                      <div class="app-chips"><span class="app-chip">Year 8</span><span class="app-chip on">Year 9</span><span class="app-chip on">Year 10</span><span class="app-chip on">Year 11</span></div>
+                    </div>
+                    <span class="app-btn">Post it</span>
+                  </div>
+                  <div class="app-tabs">
+                    <span class="app-tab"><svg><use href="#i-home"/></svg>Home</span>
+                    <span class="app-tab"><svg><use href="#i-search"/></svg>Search</span>
+                    <span class="app-tab on"><svg><use href="#i-post"/></svg>Post</span>
+                    <span class="app-tab"><svg><use href="#i-me"/></svg>Profile</span>
+                    <span class="app-tab"><svg><use href="#i-gear"/></svg>Settings</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. Searching -->
+              <div class="slide" role="img" data-caption="Browsing by category"
+                   aria-label="App screen: search. A search bar, six category tiles, year level filters and a row of items posted recently.">
+                <div class="app">
+                  <div class="app-status"><span>9:41</span><span class="app-island"></span><svg class="app-batt" viewBox="0 0 26 12"><rect x="1" y="1" width="21" height="10" rx="3"/><rect x="3.5" y="3.5" width="14" height="5" rx="1.5" class="fill"/><path d="M24 4.5v3"/></svg></div>
+                  <div class="app-body">
+                    <p class="app-title">Search</p>
+                    <div class="app-search"><svg><use href="#i-search"/></svg>Search items</div>
+                    <p class="app-label">Browse by category</p>
+                    <div class="app-tiles">
+                      <span class="app-tile t1"><svg><use href="#c-book"/></svg>Books</span>
+                      <span class="app-tile t2"><svg><use href="#c-shirt"/></svg>Clothing</span>
+                      <span class="app-tile t3"><svg><use href="#c-pencil"/></svg>Educational</span>
+                      <span class="app-tile t2"><svg><use href="#c-ball"/></svg>Sports</span>
+                      <span class="app-tile t3"><svg><use href="#c-laptop"/></svg>Electronics</span>
+                      <span class="app-tile t1"><svg><use href="#c-sofa"/></svg>Household</span>
+                    </div>
+                    <p class="app-label">Year level</p>
+                    <div class="app-chips flat"><span class="app-chip">Year 7</span><span class="app-chip">Year 8</span><span class="app-chip on">Year 9</span><span class="app-chip">Year 10</span></div>
+                    <p class="app-label">Just posted</p>
+                    <div class="app-mini">
+                      <span class="app-mini-card"><span class="app-thumb k"><svg viewBox="0 0 120 120"><use href="#ill-books"/></svg></span><span><b>Chemistry textbook</b><small>Year 10–11</small></span></span>
+                      <span class="app-mini-card"><span class="app-thumb p"><svg viewBox="0 0 120 120"><use href="#ill-calc"/></svg></span><span><b>Graphing calculator</b><small>Year 9–11</small></span></span>
+                    </div>
+                  </div>
+                  <div class="app-tabs">
+                    <span class="app-tab"><svg><use href="#i-home"/></svg>Home</span>
+                    <span class="app-tab on"><svg><use href="#i-search"/></svg>Search</span>
+                    <span class="app-tab"><svg><use href="#i-post"/></svg>Post</span>
+                    <span class="app-tab"><svg><use href="#i-me"/></svg>Profile</span>
+                    <span class="app-tab"><svg><use href="#i-gear"/></svg>Settings</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. Asking for an item -->
+              <div class="slide" role="img" data-caption="Asking for a textbook"
+                   aria-label="App screen: a chemistry textbook for Year 10 to 11, in good condition, with an Ask for it button.">
+                <div class="app">
+                  <div class="app-status"><span>9:41</span><span class="app-island"></span><svg class="app-batt" viewBox="0 0 26 12"><rect x="1" y="1" width="21" height="10" rx="3"/><rect x="3.5" y="3.5" width="14" height="5" rx="1.5" class="fill"/><path d="M24 4.5v3"/></svg></div>
+                  <div class="app-body">
+                    <div class="app-nav"><span class="app-back">‹</span><span>Item</span><span class="app-back hide"></span></div>
+                    <div class="app-photo app-photo-books"><svg viewBox="0 0 120 120"><use href="#ill-books"/></svg></div>
+                    <div>
+                      <p class="app-item">Chemistry textbook</p>
+                      <p class="muted">1 copy · Good condition</p>
+                    </div>
+                    <div class="app-chips flat"><span class="app-chip on">Year 10–11</span><span class="app-chip">Books</span></div>
+                    <div class="app-card app-note">Some highlighting in chapter 3. Otherwise like new.</div>
+                    <p class="muted small">Posted 2 days ago by a Year 12 student</p>
+                    <span class="app-btn">Ask for it</span>
+                  </div>
+                  <div class="app-tabs">
+                    <span class="app-tab on"><svg><use href="#i-home"/></svg>Home</span>
+                    <span class="app-tab"><svg><use href="#i-search"/></svg>Search</span>
+                    <span class="app-tab"><svg><use href="#i-post"/></svg>Post</span>
+                    <span class="app-tab"><svg><use href="#i-me"/></svg>Profile</span>
+                    <span class="app-tab"><svg><use href="#i-gear"/></svg>Settings</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+        <div class="show-controls">
+          <button class="show-btn" type="button" data-step="-1" aria-label="Previous screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6"/></svg></button>
+          <p class="show-caption" aria-live="polite">Posting a calculator</p>
+          <button class="show-btn" type="button" data-step="1" aria-label="Next screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="shares" aria-labelledby="shares-title">
+    <div class="note">
+      <span class="tape" aria-hidden="true"></span>
+      <h2 id="shares-title">What people share</h2>
+      <ul role="list">
+        <li>Last year’s textbooks</li>
+        <li>A spare calculator</li>
+        <li>PE kit you’ve grown out of</li>
+        <li>Lab coats, novels, sports gear</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="game" aria-labelledby="game-title">
+    <div class="game-panel">
+      <div class="game-text">
+        <h2 id="game-title">Help Sharity deliver</h2>
+        <p>Sharity used to be the box someone’s laptop came in. Now he runs around school handing stuff out. How many levels can you clear?</p>
+        <a class="btn" href="play.html">Play the game</a>
+      </div>
+      <img class="game-art" src="assets/web/sharity-carry.webp" width="720" height="917" loading="lazy"
+           alt="Sharity carrying a stack of books with a calculator on top">
+      <img class="sticker sticker-game" src="assets/web/sticker-for-you.webp" width="320" height="369" loading="lazy" alt="">
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <svg class="footer-wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path class="fill" d="M0 22 C 100 4, 200 36, 300 20 S 500 6, 600 22 S 800 36, 900 18 S 1100 8, 1200 22 V40 H0 Z"/>
+    <path class="line" d="M0 22 C 100 4, 200 36, 300 20 S 500 6, 600 22 S 800 36, 900 18 S 1100 8, 1200 22"/>
+  </svg>
+  <div class="footer-inner">
+    <p>ShareAble is a student project at Chinese International School, Hong Kong.</p>
+    <p>Questions? Email <a href="mailto:shareable@cis.edu.hk">shareable@cis.edu.hk</a></p>
+    <!-- Instagram: add once the team has a handle.
+    <p><a href="https://instagram.com/HANDLE" target="_blank" rel="noopener">Instagram</a></p>
+    -->
+  </div>
+</footer>
+
+<script>
+/* App screen slideshow: moves on every 4 seconds, stops once someone uses the arrows. */
+(function () {
+  var show = document.getElementById("show");
+  if (!show) return;
+  var track = show.querySelector(".slides");
+  var slides = show.querySelectorAll(".slide");
+  var caption = show.querySelector(".show-caption");
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var i = 0, timer = 0, stopped = false;
+
+  function go(n) {
+    i = (n + slides.length) % slides.length;
+    track.style.transform = "translateX(" + (-100 * i) + "%)";
+    for (var k = 0; k < slides.length; k++) slides[k].setAttribute("aria-hidden", k === i ? "false" : "true");
+    caption.textContent = slides[i].getAttribute("data-caption");
+  }
+  function play() {
+    clearInterval(timer);
+    if (still || stopped) return;
+    timer = setInterval(function () { go(i + 1); }, 4000);
+  }
+  function hold() { clearInterval(timer); }
+
+  show.querySelectorAll(".show-btn").forEach(function (b) {
+    b.addEventListener("click", function () {
+      stopped = true; hold();
+      caption.setAttribute("aria-live", "polite");
+      go(i + Number(b.getAttribute("data-step")));
+    });
+  });
+  show.addEventListener("mouseenter", hold);
+  show.addEventListener("mouseleave", play);
+  show.addEventListener("focusin", hold);
+  show.addEventListener("focusout", play);
+
+  caption.setAttribute("aria-live", "off");
+  go(0);
+  play();
+})();
+</script>
+
+</body>
+</html>

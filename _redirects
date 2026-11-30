@@ -1,0 +1,2 @@
+# Netlify: send www to the bare domain
+https://www.shareablecis.com/* https://shareablecis.com/:splat 301!
